@@ -1,0 +1,22 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+*.env
+
+# Databases
+*.sqlite3
+*.db
+*.sql
+*.sqlite
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
