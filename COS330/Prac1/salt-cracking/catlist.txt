@@ -1,0 +1,259 @@
+Snow Leopard
+Panthera uncia
+Tiger
+Panthera tigris
+Jaguar
+Panthera onca
+Lion
+Panthera leo
+Leopard
+Panthera pardus
+Clouded Leopard
+Neofelis nebulosa
+Sunda Clouded Leopard
+Neofelis diardi
+Eurasian Lynx
+Lynx lynx
+Canada Lynx
+Lynx canadensis
+Iberian Lynx
+Lynx pardinus
+Bobcat
+Lynx rufus
+Puma / Cougar / Mountain Lion
+Puma concolor
+Cheetah
+Acinonyx jubatus
+Jaguarundi
+Herpailurus yagouaroundi
+Fishing Cat
+Prionailurus viverrinus
+Mainland Leopard Cat
+Prionailurus bengalensis
+Sunda Leopard Cat
+Prionailurus javanensis
+Flat-headed Cat
+Prionailurus planiceps
+Rusty-spotted Cat
+Prionailurus rubiginosus
+Pallas's Cat / Manul
+Otocolobus manul
+Serval
+Leptailurus serval
+Caracal
+Caracal caracal
+African Golden Cat
+Caracal aurata
+Marbled Cat
+Pardofelis marmorata
+Bornean Bay Cat
+Catopuma badia
+Asiatic Golden Cat
+Catopuma temminckii
+Jungle Cat
+Felis chaus
+Chinese Mountain Cat
+Felis bieti
+European Wildcat
+Felis silvestris
+African-Asiatic Wildcat
+Felis lybica
+Sand Cat
+Felis margarita
+Black-footed Cat
+Felis nigripes
+Ocelot
+Leopardus pardalis
+Geoffroy's Cat
+Leopardus geoffroyi
+Andean Cat
+Leopardus jacobita
+Margay
+Leopardus wiedii
+Pampas Cat (Central Chilean)
+Leopardus colocola
+Brazilian Pampas Cat
+Leopardus braccatus
+Uruguayan Pampas Cat
+Leopardus fasciatus
+Northern Pampas Cat
+Leopardus garleppi
+Southern Pampas Cat
+Leopardus pajeros
+Oncilla / Northern Tiger Cat
+Leopardus tigrinus
+Southern Tiger Cat
+Leopardus guttulus
+Guiña / Kodkod
+Leopardus guigna
+Clouded Tiger Cat
+Leopardus pardinoides
+snow leopard
+SnowLeopard
+panthera uncia
+Pantherauncia
+tiger
+panthera tigris
+Pantheratigris
+jaguar
+panthera onca
+Pantheraonca
+lion
+panthera leo
+Pantheraleo
+leopard
+panthera pardus
+Pantherapardus
+clouded leopard
+CloudedLeopard
+neofelis nebulosa
+Neofelisnebulosa
+sunda clouded leopard
+SundaCloudedLeopard
+neofelis diardi
+Neofelisdiardi
+eurasian lynx
+EurasianLynx
+lynx lynx
+Lynxlynx
+canada lynx
+CanadaLynx
+lynx canadensis
+Lynxcanadensis
+iberian lynx
+IberianLynx
+lynx pardinus
+Lynxpardinus
+bobcat
+lynx rufus
+Lynxrufus
+puma / cougar / mountain lion
+Puma/Cougar/MountainLion
+puma concolor
+Pumaconcolor
+cheetah
+acinonyx jubatus
+Acinonyxjubatus
+jaguarundi
+herpailurus yagouaroundi
+Herpailurusyagouaroundi
+fishing cat
+FishingCat
+prionailurus viverrinus
+Prionailurusviverrinus
+mainland leopard cat
+MainlandLeopardCat
+prionailurus bengalensis
+Prionailurusbengalensis
+sunda leopard cat
+SundaLeopardCat
+prionailurus javanensis
+Prionailurusjavanensis
+flat-headed cat
+Flat-headedCat
+prionailurus planiceps
+Prionailurusplaniceps
+rusty-spotted cat
+Rusty-spottedCat
+prionailurus rubiginosus
+Prionailurusrubiginosus
+pallas's cat / manul
+Pallas'sCat/Manul
+otocolobus manul
+Otocolobusmanul
+serval
+leptailurus serval
+Leptailurusserval
+caracal
+caracal caracal
+Caracalcaracal
+african golden cat
+AfricanGoldenCat
+caracal aurata
+Caracalaurata
+marbled cat
+MarbledCat
+pardofelis marmorata
+Pardofelismarmorata
+bornean bay cat
+BorneanBayCat
+catopuma badia
+Catopumabadia
+asiatic golden cat
+AsiaticGoldenCat
+catopuma temminckii
+Catopumatemminckii
+jungle cat
+JungleCat
+felis chaus
+Felischaus
+chinese mountain cat
+ChineseMountainCat
+felis bieti
+Felisbieti
+european wildcat
+EuropeanWildcat
+felis silvestris
+Felissilvestris
+african-asiatic wildcat
+African-AsiaticWildcat
+felis lybica
+Felislybica
+sand cat
+SandCat
+felis margarita
+Felismargarita
+black-footed cat
+Black-footedCat
+felis nigripes
+Felisnigripes
+ocelot
+leopardus pardalis
+Leoparduspardalis
+geoffroy's cat
+Geoffroy'sCat
+leopardus geoffroyi
+Leopardusgeoffroyi
+andean cat
+AndeanCat
+leopardus jacobita
+Leopardusjacobita
+margay
+leopardus wiedii
+Leoparduswiedii
+pampas cat (central chilean)
+PampasCat(CentralChilean)
+leopardus colocola
+Leoparduscolocola
+brazilian pampas cat
+BrazilianPampasCat
+leopardus braccatus
+Leopardusbraccatus
+uruguayan pampas cat
+UruguayanPampasCat
+leopardus fasciatus
+Leopardusfasciatus
+northern pampas cat
+NorthernPampasCat
+leopardus garleppi
+Leopardusgarleppi
+southern pampas cat
+SouthernPampasCat
+leopardus pajeros
+Leoparduspajeros
+oncilla / northern tiger cat
+Oncilla/NorthernTigerCat
+leopardus tigrinus
+Leopardustigrinus
+southern tiger cat
+SouthernTigerCat
+leopardus guttulus
+Leopardusguttulus
+guiña / kodkod
+Guiña/Kodkod
+leopardus guigna
+Leopardusguigna
+clouded tiger cat
+CloudedTigerCat
+leopardus pardinoides
+Leoparduspardinoides
