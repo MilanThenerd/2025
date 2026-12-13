@@ -19,9 +19,12 @@ inline void startUpGLFW() {
 
 inline void startUpGLEW() {
     glewExperimental = true;
-    if (glewInit() != GLEW_OK) {
+    GLenum status = glewInit();
+    // On Wayland GLFW uses EGL, and GLEW reports "no GLX display" even though
+    // the OpenGL functions loaded fine.
+    if (status != GLEW_OK && status != GLEW_ERROR_NO_GLX_DISPLAY) {
         glfwTerminate();
-        throw getError();
+        throw (const char *)glewGetErrorString(status);
     }
 }
 
