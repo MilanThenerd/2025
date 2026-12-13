@@ -1,0 +1,19 @@
+# Windows download markers
+*Zone.Identifier
+
+# Build output
+*.o
+*.class
+*.gcda
+*.gcno
+*.gcov
+*.pyc
+target/
+obj/
+vgcore.*
+
+# Dependencies (reinstall with npm install / pip)
+node_modules/
+venv/
+.venv/
+__pycache__/
